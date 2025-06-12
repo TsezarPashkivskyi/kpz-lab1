@@ -1,0 +1,96 @@
+﻿<Page x:Class="Critters_at_War.Views.MenuView"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Critters_at_War.Views"
+      mc:Ignorable="d" 
+      d:DesignHeight="1080" d:DesignWidth="1920"
+      Title="MenuView">
+
+    <Grid x:Name="MainMenu">
+        <Grid.Background>
+            <ImageBrush ImageSource="/Resources/Images/Warship.jpg" Stretch="UniformToFill"/>
+        </Grid.Background>
+        <TextBlock Text="Critters at War" 
+               FontSize="120" FontFamily="Impact" 
+               TextAlignment="Center" 
+               Foreground="#FFE0BB01"
+               Margin="7,7,0,0"/>
+        <TextBlock Text="Critters at War" 
+               FontSize="120" FontFamily="Impact" 
+               TextAlignment="Center" 
+               Foreground="#FF737373" 
+               TextDecorations="Underline"/>
+        <ContentControl x:Name="MainContent"
+            Content="{Binding CurrentView}"
+            Visibility="Collapsed"/>
+        <Grid x:Name="Menu" Grid.RowSpan="2" Visibility="Visible">
+            <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" Width="500">
+                <Border Background="#AA000000"
+                        CornerRadius="10"
+                        Width="400"
+                        Height="100"
+                        Margin="0,5">
+                    <Button Content="Грати" 
+                            Command="{Binding NewMatchCommand}"
+                            FontSize="48"
+                            FontFamily="Impact"
+                            Background="Transparent"
+                            Foreground="White"
+                            BorderThickness="0"
+                            Width="400"
+                            Height="100"/>
+                </Border>
+
+                <Border Background="#AA000000"
+                        CornerRadius="10"
+                        Width="400"
+                        Height="100"
+                        Margin="0,5">
+                    <Button Content="Налаштування"
+                            Command="{Binding SettingsCommand}"
+                            FontSize="36"
+                            FontFamily="Impact"
+                            Background="Transparent"
+                            Foreground="White"
+                            BorderThickness="0"
+                            Width="400"
+                            Height="100"/>
+                </Border>
+
+                <Border Background="#AA000000"
+                        CornerRadius="10"
+                        Width="400"
+                        Height="100"
+                        Margin="0,5">
+                    <Button Content="Правила"
+                            Command="{Binding RulesCommand}"
+                            FontSize="36"
+                            FontFamily="Impact"
+                            Background="Transparent"
+                            Foreground="White"
+                            BorderThickness="0"
+                            Width="400"
+                            Height="100"/>
+                </Border>
+
+                <Border Background="#AA000000"
+                        CornerRadius="10"
+                        Width="400"
+                        Height="100"   
+                        Margin="0,5">
+                    <Button Content="Вихід"
+                            Command="{Binding ExitCommand}"
+                            FontSize="36"
+                            FontFamily="Impact"
+                            Background="Transparent"
+                            Foreground="White"
+                            BorderThickness="0"
+                            Width="400"
+                            Height="100"/>
+                </Border>
+            </StackPanel>
+        </Grid>
+    </Grid>
+</Page>
