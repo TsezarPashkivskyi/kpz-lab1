@@ -284,6 +284,7 @@ namespace Critters_at_War.ViewModels
         public bool IsTargetingForAbility => CurrentAbilityState != AbilityState.None;
 
         public ICommand SelectCardCommand { get; }
+        public ICommand GoMenu { get; }
         public ICommand SelectTheaterCommand { get; }
         public ICommand EndTurnCommand { get; }
         public ICommand AcceptTurnCommand { get; }
@@ -338,6 +339,7 @@ namespace Critters_at_War.ViewModels
         {
             _navigationService = navigationService;
             _gameManager = new GameManager();
+            GoMenu = new RelayCommand(_ => _navigationService.GoBack());
 
             SelectCardCommand = new RelayCommand(card => SelectedCard = card as PlayingCard,
                 card => ((IsPlayer1Turn && CanInteractWithPlayer1Cards) || (!IsPlayer1Turn && CanInteractWithPlayer2Cards)) || CurrentAbilityState == AbilityState.AwaitingTransportSourceCard);
@@ -590,7 +592,7 @@ namespace Critters_at_War.ViewModels
                     }
                     else
                     {
-                        bool isContainmentActive = TheaterCards.SelectMany(t => t.Player1Cards.Concat(t.Player2Cards))
+                        bool isContainmentActive = TheaterCards.SelectMany(t => t.Player1Cards.Concat(t.Player2Cards))  
                                                            .Any(c => c.Name == CardName.Containment_A5 && !c.IsFlipped);
 
                         if (wasFlipped && isContainmentActive)

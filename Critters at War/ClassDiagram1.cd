@@ -2,6 +2,9 @@
 <ClassDiagram MajorVersion="1" MinorVersion="1">
   <Class Name="Critters_at_War.ViewModels.GameViewModel">
     <Position X="9.5" Y="0.75" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Properties" Collapsed="true" />
+    </Compartments>
     <InheritanceLine Type="Critters_at_War.ViewModels.BaseViewModel" FixedFromPoint="true" FixedToPoint="true">
       <Path>
         <Point X="7.25" Y="0.812" />
@@ -192,35 +195,35 @@
     <Lollipop Position="0.2" />
   </Class>
   <Enum Name="Critters_at_War.Enums.AbilityState" Collapsed="true">
-    <Position X="27.75" Y="0.75" Width="1.5" />
+    <Position X="15.25" Y="6.25" Width="1.5" />
     <TypeIdentifier>
       <HashCode>AAAAAAABAAIAAAAEIAAAAAAAIAgAAAAAAAAAAwEAAAA=</HashCode>
       <FileName>Enums\AbilityState.cs</FileName>
     </TypeIdentifier>
   </Enum>
   <Enum Name="Critters_at_War.Enums.CardName" Collapsed="true">
-    <Position X="27.75" Y="1.5" Width="1.5" />
+    <Position X="15.25" Y="7" Width="1.5" />
     <TypeIdentifier>
       <HashCode>AAABAAAAAKBAIQAAIAAgAIARAIJIAACCAAQAAQBAAAA=</HashCode>
       <FileName>Enums\CardName.cs</FileName>
     </TypeIdentifier>
   </Enum>
   <Enum Name="Critters_at_War.Enums.CardType" Collapsed="true">
-    <Position X="27.75" Y="2.25" Width="1.5" />
+    <Position X="15.25" Y="7.75" Width="1.5" />
     <TypeIdentifier>
       <HashCode>AAAAAAAAAAAABAAAAQAAACAAAAAAAAAAAAAAAAAAEAA=</HashCode>
       <FileName>Enums\CardType.cs</FileName>
     </TypeIdentifier>
   </Enum>
   <Enum Name="Critters_at_War.Enums.CardValue" Collapsed="true">
-    <Position X="27.75" Y="3" Width="1.5" />
+    <Position X="15.25" Y="8.5" Width="1.5" />
     <TypeIdentifier>
       <HashCode>AAAAAAAAAAAAAAAAEAAEAAAAAQAEAAAAAAgAAAgAAIA=</HashCode>
       <FileName>Enums\CardValue.cs</FileName>
     </TypeIdentifier>
   </Enum>
   <Enum Name="Critters_at_War.Enums.TheaterType" Collapsed="true">
-    <Position X="27.75" Y="3.75" Width="1.5" />
+    <Position X="15.25" Y="9.25" Width="1.5" />
     <TypeIdentifier>
       <HashCode>AAAAAAAAAAAABAAAAQAAAAAAAAAAAAAAAAAAAAAAEAA=</HashCode>
       <FileName>Enums\TheaterType.cs</FileName>

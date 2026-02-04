@@ -483,11 +483,17 @@
                     <Run Text="Переможець: "/>
                     <Run Text="{Binding Winner.IsFirstPlayer, Converter={StaticResource PlayerNameConverter}}"/>
                 </TextBlock>
-                <Button Command="{Binding StartNewGameCommand}"
+                    <Button Command="{Binding StartNewGameCommand}"
                         Style="{StaticResource EndTurnButtonStyle}"
                         Width="200"
                         Height="40">
                     <TextBlock Text="Почати нову гру"/>
+                    </Button>
+                <Button Command="{Binding GoMenu}"
+                    Style="{StaticResource EndTurnButtonStyle}"
+                    Width="200"
+                    Height="40">
+                    <TextBlock Text="Вийти у меню"/>
                 </Button>
             </StackPanel>
         </Border>
@@ -521,6 +527,24 @@
                     </Button>
                 </StackPanel>
             </StackPanel>
+        </Border>
+        <Border Grid.Row="0" 
+       Background="#AA000000"
+       CornerRadius="10"
+       Width="140"
+       HorizontalAlignment="Left">
+            <Button 
+                Content="Список карт" 
+                Command="{Binding ShowCardsCommand}"
+                HorizontalAlignment="Left"
+                FontSize="20"
+                FontFamily="Impact"
+                Background="Transparent"
+                Foreground="White"
+                BorderThickness="0"
+                Width="140"
+                Height="60"
+                Panel.ZIndex="999"/>
         </Border>
         <ContentControl Content="{Binding GameContent}"/>
     </Grid>
